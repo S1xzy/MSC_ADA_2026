@@ -40,6 +40,9 @@ python -m venv .venv
    # Reserved for Windows (PowerShell)
    .venv\Scripts\Activate.ps1
 
+   # Researved for Linux/MacOs
+   source .venv/bin/activate
+
    # Reserved for Windows (Command Prompt)
    .venv\Scripts\activate
 ```
