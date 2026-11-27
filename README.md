@@ -72,6 +72,9 @@ pip install -r requirements.txt
 | `git status` | Checks the status of files in the project, such as modified files, newly created files, or files staged for Commit (Staging Area) |
 | `git add .` | Adds all modified files to the Staging Area in preparation before saving changes (to specify a particular file, use `git add <file_name>`) |
 | `git commit -m "..."` | Saves the changes of files in the Staging Area into the Local Repository's history, accompanied by a message describing the edits inside quotation marks |
+|`git branch`| Check the status of branch
+|`git switch <branch_name>`| Switch to the <> branch
+|`git push -u origin your-branch-name`| Push the new branch to the github
 | `git branch -M main` | Renames the current project's main branch to `main` to match GitHub's standard |
 | `git remote add origin <url>` | Connects the local repository on your machine to a Remote Repository on GitHub at the specified `<url>`, naming the connection point `origin` |
 | `git push -u origin main` | Uploads (pushes) all commit history from the local `main` branch up to the Remote Repository (`origin`) on GitHub |
