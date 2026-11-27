@@ -55,25 +55,26 @@ pip install -r requirements.txt
 ```
 
 ## Essential Commands for `venv` and `pip`
-| คำสั่ง (Command) | หน้าที่และการทำงาน |
+| Command | Purpose and Function |
 | :--- | :--- |
-| `python -m venv .venv` | สร้างสภาพแวดล้อมเสมือน (Virtual Environment) ชื่อ `.venv` เพื่อแยกไลบรารีของโปรเจกต์นี้ออกจากระบบหลักของเครื่อง (บน macOS/Linux ใช้ `python3`) |
-| `.venv\Scripts\Activate.ps1` | เปิดใช้งาน (Activate) สภาพแวดล้อมเสมือนบน Windows PowerShell (หากใช้ Command Prompt ใช้ `.venv\Scripts\activate` และ macOS/Linux ใช้ `source .venv/bin/activate`) |
-| `deactivate` | ปิดการใช้งาน (ออกจาก) Virtual Environment ปัจจุบัน เพื่อกลับไปใช้สภาพแวดล้อมหลักของระบบ |
-| `pip install <package_name>` | ดาวน์โหลดและติดตั้งไลบรารีหรือแพ็กเกจเสริมของ Python ที่ระบุไว้ลงในสภาพแวดล้อมปัจจุบัน |
-| `pip list` | แสดงรายชื่อแพ็กเกจทั้งหมดพร้อมเลขเวอร์ชันที่ถูกติดตั้งอยู่ในสภาพแวดล้อมปัจจุบัน |
-| `pip freeze > requirements.txt` | ส่งออกรายชื่อแพ็กเกจทั้งหมดและเวอร์ชันที่ติดตั้งอยู่ บันทึกลงในไฟล์ `requirements.txt` เพื่อใช้ส่งต่อให้ผู้อื่นติดตั้งตามได้เหมือนกัน |
-| `pip install -r requirements.txt` | อ่านรายชื่อแพ็กเกจจากไฟล์ `requirements.txt` และติดตั้งไลบรารีทั้งหมดตามเวอร์ชันที่ระบุไว้โดยอัตโนมัติ |
+| `python -m venv .venv` | Creates a Virtual Environment named `.venv` to isolate this project's libraries from the system's main environment (on macOS/Linux, use `python3`) |
+| `.venv\Scripts\Activate.ps1` | Activates the virtual environment on Windows PowerShell (if using Command Prompt, use `.venv\Scripts\activate`, and on macOS/Linux, use `source .venv/bin/activate`) |
+| `deactivate` | Deactivates (exits) the current Virtual Environment to return to the system's main environment |
+| `pip install <package_name>` | Downloads and installs the specified Python library or third-party package into the current environment |
+| `pip list` | Displays a list of all installed packages along with their version numbers in the current environment |
+| `pip freeze > requirements.txt` | Exports a list of all installed packages and their versions and saves it into the `requirements.txt` file to share with others so they can install the exact same setup |
+| `pip install -r requirements.txt` | Reads the list of packages from the `requirements.txt` file and automatically installs all libraries according to the specified versions |
 
 ## Essential Commands for Git
-| คำสั่ง (Command) | หน้าที่และการทำงาน |
+| Command | Purpose and Function |
 | :--- | :--- |
-| `git init` | เริ่มต้นสร้าง Local Git Repository ใหม่ในโฟลเดอร์โปรเจกต์ปัจจุบัน เพื่อให้ Git เริ่มติดตามการเปลี่ยนแปลงของไฟล์ |
-| `git status` | ตรวจสอบสถานะของไฟล์ในโปรเจกต์ เช่น ไฟล์ที่ถูกแก้ไข ไฟล์ที่สร้างใหม่ หรือไฟล์ที่ถูกเตรียมพร้อมสำหรับการ Commit (Staging Area) |
-| `git add .` | เพิ่มไฟล์ที่มีการเปลี่ยนแปลงทั้งหมดเข้าสู่ Staging Area เพื่อเตรียมความพร้อมก่อนบันทึกการเปลี่ยนแปลง (หากต้องการระบุเฉพาะไฟล์ใช้ `git add <ชื่อไฟล์>`) |
-| `git commit -m "..."` | บันทึกการเปลี่ยนแปลงของไฟล์ที่อยู่ใน Staging Area ลงในประวัติของ Local Repository พร้อมแนบข้อความอธิบายการแก้ไขในเครื่องหมายคำพูด |
-| `git branch -M main` | เปลี่ยนชื่อ Branch หลักของโปรเจกต์ปัจจุบันให้เป็น `main` เพื่อให้ตรงกับมาตรฐานของ GitHub |
-| `git remote add origin <url>` | เชื่อมต่อ Local Repository ในเครื่องเข้ากับ Remote Repository บน GitHub ตามลิงก์ `<url>` ที่ระบุ โดยตั้งชื่อจุดเชื่อมต่อว่า `origin` |
-| `git push -u origin main` | อัปโหลด (Push) ประวัติการ Commit ทั้งหมดจาก Branch `main` ในเครื่องขึ้นไปยัง Remote Repository (`origin`) บน GitHub |
-| `git pull` | ดึงข้อมูลและอัปเดตการเปลี่ยนแปลงล่าสุดจาก Remote Repository บน GitHub ลงมาผสานเข้ากับโค้ดในเครื่อง |
-| `git clone <url>` | คัดลอก (ดาวน์โหลด) โปรเจกต์ทั้งหมด รวมถึงประวัติการแก้ไขจาก Remote Repository ตาม `<url>` ลงมาไว้ในเครื่องคอมพิวเตอร์ |
+| `git init` | Initializes a new Local Git Repository in the current project folder so Git can start tracking file changes |
+| `git status` | Checks the status of files in the project, such as modified files, newly created files, or files staged for Commit (Staging Area) |
+| `git add .` | Adds all modified files to the Staging Area in preparation before saving changes (to specify a particular file, use `git add <file_name>`) |
+| `git commit -m "..."` | Saves the changes of files in the Staging Area into the Local Repository's history, accompanied by a message describing the edits inside quotation marks |
+| `git branch -M main` | Renames the current project's main branch to `main` to match GitHub's standard |
+| `git remote add origin <url>` | Connects the local repository on your machine to a Remote Repository on GitHub at the specified `<url>`, naming the connection point `origin` |
+| `git push -u origin main` | Uploads (pushes) all commit history from the local `main` branch up to the Remote Repository (`origin`) on GitHub |
+| `git pull` | Fetches and updates the latest changes from the Remote Repository on GitHub and merges them into your local code |
+| `git clone <url>` | Copies (downloads) the entire project, including its edit history, from a Remote Repository at `<url>` onto your computer |
+```[cite: 1, 2, 5]
